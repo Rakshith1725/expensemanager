@@ -1,0 +1,65 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #e3f2fd, #f8f9fa);
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styling */
+.card {
+  border-radius: 15px;
+  border: none;
+  background: #ffffff;
+}
+
+/* App title */
+.card h2 {
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Add Expense button */
+.btn-primary {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+/* Expense list items */
+.list-group-item {
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #eee;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.list-group-item:hover {
+  transform: scale(1.01);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Amount text */
+.list-group-item span.fw-bold {
+  color: #198754;
+}
+
+/* Delete button */
+.btn-danger {
+  border-radius: 8px;
+}
+
+/* Total section */
+h5 {
+  font-weight: 700;
+  color: #212529;
+}
